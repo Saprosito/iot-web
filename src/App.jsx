@@ -14,7 +14,7 @@ function Sensor() {
   useEffect(() => {
     const obtenerDatos = async () => {
       try {
-        const res = await fetch("https://iot-api.onrender.com/distancia");
+        const res = await fetch("https://iot-api-mywo.onrender.com/distancia");
         const data = await res.json();
         setDistancia(data.distancia);
       } catch (error) {
